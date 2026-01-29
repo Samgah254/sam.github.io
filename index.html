@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <meta name="description" content="S11G – Junior Web Developer skilled in HTML, CSS, JavaScript, PHP, Databases, Robotics (C++), and Gaming Tutorship." />
+  <meta name="keywords" content="S11G, Web Developer, HTML, CSS, JavaScript, PHP, Robotics, C++, Gaming Tutor" />
+  <meta name="author" content="S11G" />
+
+  <title>S11G | Junior Web Developer</title>
+
+  <style>
+    :root {
+      --bg: #000;
+      --card: #111;
+      --text: #fff;
+      --muted: #aaa;
+      --accent: #00ffcc;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    /* LOGO */
+    .logo {
+      font-size: clamp(3rem, 8vw, 5rem);
+      font-weight: 900;
+      letter-spacing: 6px;
+      position: relative;
+      animation: glow 3s infinite alternate;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px var(--accent); }
+      to { text-shadow: 0 0 30px var(--accent); }
+    }
+
+    header p {
+      margin-top: 15px;
+      color: var(--muted);
+      max-width: 600px;
+    }
+
+    nav {
+      margin-top: 30px;
+    }
+
+    nav a {
+      margin: 0 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      margin-bottom: 30px;
+      border-left: 4px solid var(--accent);
+      padding-left: 15px;
+    }
+
+    /* ANIMATION ON SCROLL */
+    .fade {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: 0.8s ease;
+    }
+
+    .fade.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* SKILLS */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-box {
+      background: var(--card);
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      border: 1px solid #222;
+    }
+
+    /* PROJECTS */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .project {
+      background: var(--card);
+      padding: 25px;
+      border-radius: 15px;
+      border: 1px solid #222;
+      transition: transform 0.3s ease;
+    }
+
+    .project:hover {
+      transform: translateY(-8px);
+    }
+
+    .project a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* CONTACT */
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: grid;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border-radius: 8px;
+      border: none;
+      background: #222;
+      color: #fff;
+    }
+
+    button {
+      padding: 12px;
+      background: var(--accent);
+      color: #000;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #777;
+      border-top: 1px solid #222;
+    }
+
+    /* MOBILE */
+    @media (max-width: 600px) {
+      nav a { display: inline-block; margin: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">S<span>11</span>G</div>
+  <p>Junior Web Developer • HTML • CSS • JavaScript • PHP • Databases • Robotics (C++)</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about" class="fade">
+  <h2>About Me</h2>
+  <p>
+    I’m <strong>S11G</strong>, a junior web developer passionate about modern, responsive,
+    and animated web experiences. I build front-end and back-end systems using PHP and
+    databases, tutor gaming long-term, and work with robotics using C++.
+  </p>
+</section>
+
+<section id="skills" class="fade">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill-box">HTML5</div>
+    <div class="skill-box">CSS3</div>
+    <div class="skill-box">JavaScript</div>
+    <div class="skill-box">PHP</div>
+    <div class="skill-box">Databases</div>
+    <div class="skill-box">Robotics (C++)</div>
+    <div class="skill-box">Gaming Tutor</div>
+  </div>
+</section>
+
+<section id="projects" class="fade">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="project">
+      <h3>Fine Moves Safari</h3>
+      <p>Safari & travel website showcasing tourism services.</p>
+      <a href="#" target="_blank">View Live Demo →</a>
+    </div>
+
+    <div class="project">
+      <h3>MM2 Online Shop</h3>
+      <p>E-commerce platform with product listings and backend logic.</p>
+      <a href="#" target="_blank">View Live Demo →</a>
+    </div>
+
+    <div class="project">
+      <h3>Gaming Tutor Platform</h3>
+      <p>Long-term tutoring for gaming, PHP systems & robotics with C++.</p>
+      <a href="#" target="_blank">View Live Demo →</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="fade">
+  <h2>Contact Me</h2>
+  <form action="contact.php" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <p style="text-align:center; margin-top:20px;">
+    📞 0113940278 | 📧 samgah115@gmail.com<br />
+    Social: <strong>@s11gd23w</strong>
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 S11G. Built with passion.</p>
+</footer>
+
+<script>
+  const faders = document.querySelectorAll('.fade');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, { threshold: 0.2 });
+
+  faders.forEach(fade => observer.observe(fade));
+</script>
+
+</body>
+</html>
+
+<!-- PHP FILE (contact.php)
+
+<?php
+$host = "localhost";
+$user = "root";
+$pass = "";
+$db = "portfolio";
+
+$conn = new mysqli($host, $user, $pass, $db);
+
+if ($conn->connect_error) {
+  die("Connection failed");
+}
+
+$name = $_POST['name'];
+$email = $_POST['email'];
+$message = $_POST['message'];
+
+$sql = "INSERT INTO messages (name, email, message) VALUES ('$name','$email','$message')";
+$conn->query($sql);
+
+header("Location: index.html");
+?>
+
+-->
